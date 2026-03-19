@@ -1,0 +1,9 @@
+{
+  "include": ["python", "Tkinter"],
+  "exclude": ["**/node_modules", "**/__pycache__", "**/.*"],
+  "extraPaths": ["./python", "./python/Alumno", "./python/Grupo"],
+  "pythonVersion": "3.10",
+  "typeCheckingMode": "basic",
+  "reportMissingImports": false,
+  "reportMissingModuleSource": false
+}
